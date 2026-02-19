@@ -275,7 +275,7 @@ nav a:hover {
     /* Top margin for header */
     border-radius: 20px;
     overflow: hidden;
-    background-image: url('images/hero.png');
+    background-image: url('hero.png');
     background-size: cover;
     background-position: center 30%;
     /* Adjust focus */
